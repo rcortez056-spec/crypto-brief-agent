@@ -15,7 +15,8 @@ A CLI agent that pulls live crypto market data using the CoinMarketCap Pro API.
 1. Clone the repo
 2. Install dependencies:
 3. Create a `.env` file in the root directory:
-4.  4. Run the agent: 5.  python agent.py
+4. Run the agent:
+5. python agent.py
    
 ## Demo
 
@@ -30,4 +31,4 @@ https://youtu.be/PBSSAyIqlwM
 ## Author
 
 Ramon Cortez — AI Architect  
-linkedin.com/in/ramon-cortez-a227a2112
+[LinkedIn Link](linkedin.com/in/ramon-cortez-a227a2112)
